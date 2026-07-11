@@ -1,1 +1,1 @@
-Clooection of past newsletters
+Collection of past newsletters
